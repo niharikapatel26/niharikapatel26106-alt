@@ -175,36 +175,33 @@ Currently developing knowledge in:
 - Modern Full-Stack Development
 
 ---
-
 ## 🏆 Certifications
 
-📜 **Coursera Certificates**
-
 ### 🌐 Web Development
-- Introduction to HTML5
-- Interactivity with JavaScript
-- XHTML – Advanced Server Side Programming with PHP
+- [Introduction to HTML5](https://coursera.org/verify/PW3ZH4DQIEJ7)
+- [Interactivity with JavaScript](https://coursera.org/verify/DEEUERIRQ0K1)
+- [XHTML – Advanced Server Side Programming with PHP](https://coursera.org/verify/3LQTG77GNGT6)
 
 ### 🐍 Python Programming
-- Programming for Everybody (Getting Started with Python) – University of Michigan
+- [Programming for Everybody (Getting Started with Python)](https://coursera.org/verify/ZUCPRQU75UTF)
 
 ### 💻 C & C++ Programming
-- C for Everyone: Part 1 – Programming Fundamentals
-- C++ For C Programmers, Part A
-- C++ For C Programmers, Part B
+- [C for Everyone: Part 1 – Programming Fundamentals](https://coursera.org/verify/9MUSZKOB428P)
+- [C++ For C Programmers, Part A](https://coursera.org/verify/VXBM7RUXKA68)
+- [C++ For C Programmers, Part B](https://coursera.org/verify/TH84EHQ88ZI8)
 
 ### 🗄️ Database Management
-- Oracle SQL Basics
+- [Oracle SQL Basics](https://coursera.org/verify/1C2I13NDYOWR)
 
 ### ☁️ Cloud Computing & AWS
-- AWS Fundamentals Specialization
+- [AWS Fundamentals Specialization](https://coursera.org/verify/specialization/X95EHAZIW3T6)
 
 ### 📱 Mobile Application Development
-- Developing Mobile Apps with Flutter
+- [Developing Mobile Apps with Flutter](https://coursera.org/verify/specialization/KK0YHO1WN4BT)
 
-### 🤖 Artificial Intelligence & Digital Technologies
-- Master AI for Digital Marketing & Content Creation
-- IoT Wireless & Cloud Computing – Emerging Technologies
+### 🤖 AI & Digital Technologies
+- [Master AI for Digital Marketing & Content Creation](https://coursera.org/verify/79H57DRAYZ8J)
+- [IoT Wireless & Cloud Computing – Emerging Technologies](coursera.org/verify/DON31NWD36HJ)
 
 ---
 
