@@ -180,15 +180,35 @@ Currently developing knowledge in:
 
 📜 **Coursera Certificates**
 
-1. [Introduction to HTML5](https://coursera.org/share/40b04341288db491ec58e8af7da3a56a)
-2. [C for Everyone, Part 1: Programming Fundamentals](https://coursera.org/share/36eaaaf54361c7ab46de113d49a2138a)
-3. [Oracle SQL Databases](https://coursera.org/share/e21c0110406ca1efe2527cb6ec0334c0)
-4. [Interactivity with JavaScript](https://coursera.org/share/2f5a393db96e439882688ace5935cb43)
-5. [C++ For C Programmers, Part A](https://coursera.org/share/18fa4e9f8f7ef2fa7e5805e1aad91089)
-6. [C++ For C Programmers, Part B](https://coursera.org/share/120ba2804dea9b9eb08e10d6feab1e91)
-7. [XHTML - Advanced Server Side Programming with PHP](https://coursera.org/share/ba320acf8c06c3050e4048c5ea6d68de)
-8. [Programming for Everybody (Getting Started with Python)](https://coursera.org/share/c922d8fdfa70332c6df0a73e6546f6c8)
-9. [Master AI for Digital Marketing & Content Creation](https://coursera.org/share/71755fd179f0dd5468ac9239bf2574e9)
+### 🌐 Web Development
+- Introduction to HTML5
+- Interactivity with JavaScript
+- XHTML – Advanced Server Side Programming with PHP
+
+### 🐍 Python Programming
+- Programming for Everybody (Getting Started with Python) – University of Michigan
+
+### 💻 C & C++ Programming
+- C for Everyone: Part 1 – Programming Fundamentals
+- C++ For C Programmers, Part A
+- C++ For C Programmers, Part B
+
+### 🗄️ Database Management
+- Oracle SQL Basics
+
+### ☁️ Cloud Computing & AWS
+- AWS Fundamentals Specialization
+
+### 📱 Mobile Application Development
+- Developing Mobile Apps with Flutter
+
+### 🤖 Artificial Intelligence & Digital Technologies
+- Master AI for Digital Marketing & Content Creation
+- IoT Wireless & Cloud Computing – Emerging Technologies
+
+---
+
+*Continuously learning and developing skills through online courses and professional certifications.*
 
 ---
 
