@@ -122,7 +122,7 @@ A web-based parking management system designed to help users explore parking loc
 
 **Tech Stack:** PHP • MySQL • HTML • CSS • JavaScript
 
-🔗 **Repository:** [View Spotto on GitHub](https://github.com/niharikapatel26106-alt/spotto-parking-management-system)
+🔗 **Repository:** [View Spotto on GitHub](https://github.com/niharikapatel26/spotto-parking-management-system)
 
 ---
 
@@ -144,7 +144,7 @@ A makeup and beauty cosmetics website developed to practice frontend web develop
 
 **Tech Stack:** HTML5 • CSS3 • JavaScript
 
-🔗 **Repository:** [View Kaleido Beauty & Cosmetics on GitHub](https://github.com/niharikapatel26106-alt/kaleido-beauty-cosmetics)
+🔗 **Repository:** [View Kaleido Beauty & Cosmetics on GitHub](https://github.com/niharikapatel26/kaleido-beauty-cosmetics)
 
 ---
 
@@ -222,8 +222,8 @@ Currently developing knowledge in:
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=niharikapatel26106-alt&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=niharikapatel26106-alt&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=niharikapatel26&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=niharikapatel26&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 ---
@@ -231,7 +231,7 @@ Currently developing knowledge in:
 ## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=niharikapatel26106-alt&theme=tokyonight&hide_border=true" alt="Niharika's GitHub Contribution Streak" />
+  <img src="https://streak-stats.demolab.com?user=niharikapatel26&theme=tokyonight&hide_border=true" alt="Niharika's GitHub Contribution Streak" />
 </p>
 
 <p align="center">
